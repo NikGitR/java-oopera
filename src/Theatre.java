@@ -11,7 +11,7 @@ public class Theatre {
                 Gender.MALE,
                 180
         );
-            System.out.println();
+
         Actor actor2 = new Actor(
                 "Анна",
                 "Сидорова",
