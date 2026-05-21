@@ -15,9 +15,9 @@ class Show {
     }
 
 
-/*    public void printDirector() {
+    public void printDirector() {
         System.out.println("Режиссер: " + director);
-    }*/
+    }
 
 
     public void printActors() {
@@ -38,6 +38,13 @@ class Show {
 
 
     public void replaceActor(Actor newActor, String oldSurname) {
+        if (listOfActors.contains(newActor)) {
+            System.out.println("Актер "
+                    + newActor.getSurname()
+                    + " уже участвует в спектакле.");
+            return;
+        }
+
         for (int i = 0; i < listOfActors.size(); i++) {
             Actor currentActor = listOfActors.get(i);
             if (currentActor.getSurname().equals(oldSurname)) {
